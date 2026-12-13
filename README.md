@@ -50,8 +50,8 @@ I enjoy learning how systems and networks work, documenting what I learn, and tu
 
 | Project | Description |
 |---|---|
-| [Networking for Cybersecurity](https://github.com/monim198939-rgb/networking-for-cybersecurity) | Structured notes on networking fundamentals, protocols, IP addressing, network security, and Wireshark. |
-| [Linux Command Notes](https://github.com/monim198939-rgb/LInux--command-notes) | A growing collection of Linux command-line notes and practical examples. |
+| [Networking for Cybersecurity](https://github.com/void-hex99/networking-for-cybersecurity) | Structured notes on networking fundamentals, protocols, IP addressing, network security, and Wireshark. |
+| [Linux Command Notes](https://github.com/void-hex99/LInux--command-notes) | A growing collection of Linux command-line notes and practical examples. |
 
 ## Current learning roadmap
 
