@@ -1,75 +1,78 @@
 <!--
-  GitHub Profile README
-  Keep this profile focused on learning, practical projects, and steady progress.
+  Monim Hossain | GitHub Profile
+  Focus: practical cybersecurity learning, networking, Linux, and Python.
 -->
 
-<h1 align="center">Hi, I'm Monim 👋</h1>
+<h1 align="center">MONIM HOSSAIN</h1>
 
 <p align="center">
-  <b>Cybersecurity Learner · Linux · Networking · Python</b>
+  <strong>Cybersecurity Learner · Networking · Linux · Python</strong>
 </p>
 
 <p align="center">
-  Building strong technical foundations through hands-on practice, structured notes, and beginner-friendly projects.
+  Building practical foundations in cybersecurity through hands-on projects,
+  technical documentation, and continuous learning.
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Focus-Cybersecurity-111827?style=for-the-badge" alt="Cybersecurity"/>
-  <img src="https://img.shields.io/badge/Learning-Linux-2f6f9f?style=for-the-badge&logo=linux&logoColor=white" alt="Linux"/>
-  <img src="https://img.shields.io/badge/Exploring-Networking-0f766e?style=for-the-badge" alt="Networking"/>
-  <img src="https://img.shields.io/badge/Building-Python%20Automation-3776ab?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+  <a href="https://github.com/void-hex99"><img src="https://img.shields.io/badge/GitHub-void--hex99-181717?style=for-the-badge&logo=github" alt="GitHub"/></a>
+  <img src="https://img.shields.io/badge/Focus-Cybersecurity-17324D?style=for-the-badge" alt="Cybersecurity"/>
+  <img src="https://img.shields.io/badge/Learning-Network%20Security-0F766E?style=for-the-badge" alt="Network Security"/>
 </p>
 
 ---
 
-## About me
+## About
 
-I'm an aspiring cybersecurity professional from Bangladesh, currently building my foundations in computer networking, Linux, and Python.
+I'm a Science student from Bangladesh working toward a future in computer science and cybersecurity. I’m currently developing my skills in computer networking, Linux, Python, and defensive security.
 
-I enjoy learning how systems and networks work, documenting what I learn, and turning concepts into practical exercises. My current direction is defensive cybersecurity, especially the skills relevant to SOC and blue-team work.
+I enjoy understanding how networks and systems work, documenting what I learn, and applying concepts through small, practical projects.
 
-- 🌱 Currently learning: Linux, networking fundamentals, and Python for automation
-- 🔍 Interested in: SOC analysis, blue-team security, and security operations
-- 🧪 Practising with: Kali Linux in a personal virtual lab
-- 📝 Learning style: hands-on exercises, clear notes, and small projects
-- 🎯 Long-term goal: grow into a skilled cybersecurity professional and contribute to a safer digital environment
+- **Currently learning:** Networking, Linux administration, and Python fundamentals
+- **Security interests:** SOC operations, blue-team practices, and network security
+- **Tools I practise with:** Kali Linux, Wireshark, Git, and GitHub
+- **Approach:** Hands-on learning, clear documentation, and responsible practice
+- **Long-term direction:** Build strong cybersecurity skills and contribute to a safer digital environment
 
-## Technical interests
+## Featured projects
+
+| Project | What it demonstrates |
+|---|---|
+| [Network Traffic Analyzer](https://github.com/void-hex99/network-traffic-analyzer) | A Python-based learning project that examines packet-capture data and produces structured traffic reports. |
+| [Networking for Cybersecurity](https://github.com/void-hex99/networking-for-cybersecurity) | Notes and learning resources covering networking concepts relevant to cybersecurity. |
+| [Linux Command Notes](https://github.com/void-hex99/LInux--command-notes) | A growing reference of Linux command-line concepts and practical examples. |
+
+## Technical toolkit
 
 <p>
   <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux"/>
   <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white" alt="Kali Linux"/>
-  <img src="https://img.shields.io/badge/Networking-0A66C2?style=flat-square" alt="Networking"/>
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white" alt="Wireshark"/>
+  <img src="https://img.shields.io/badge/Networking-0A66C2?style=flat-square" alt="Networking"/>
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"/>
   <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/>
-  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white" alt="Wireshark"/>
 </p>
 
-## Featured repositories
+## Current learning path
 
-| Project | Description |
-|---|---|
-| [Networking for Cybersecurity](https://github.com/void-hex99/networking-for-cybersecurity) | Structured notes on networking fundamentals, protocols, IP addressing, network security, and Wireshark. |
-| [Linux Command Notes](https://github.com/void-hex99/LInux--command-notes) | A growing collection of Linux command-line notes and practical examples. |
+- [x] Publish Linux and networking study notes
+- [x] Build and document a beginner network traffic analysis project
+- [ ] Strengthen Python programming and testing fundamentals
+- [ ] Deepen networking and Linux knowledge
+- [ ] Continue safe, hands-on defensive security practice
+- [ ] Develop skills relevant to SOC and blue-team workflows
 
-## Current learning roadmap
+## Connect
 
-- [x] Start documenting Linux and networking fundamentals
-- [x] Organize learning notes into public repositories
-- [ ] Continue practising Linux command-line skills
-- [ ] Strengthen Python fundamentals and automation
-- [ ] Build safe, documented defensive-security lab projects
-- [ ] Develop practical skills relevant to SOC and blue-team workflows
-
-## A simple principle
-
-<p align="center">
-  <i>Learn consistently. Practise responsibly. Document the progress.</i>
+<p>
+  <a href="https://linkedin.com/in/monim-hossain-9b640a43b">LinkedIn</a>
+  &nbsp;·&nbsp;
+  <a href="mailto:monim198939@gmail.com">Email</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/void-hex99">GitHub</a>
 </p>
 
 ---
 
-<p align="center">
-  <sub>Thanks for visiting my profile.</sub>
-</p>
+<p align="center"><sub>Learn consistently · Practise responsibly · Document the progress</sub></p>
